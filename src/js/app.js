@@ -1,5 +1,6 @@
 let username="niusha";
-console.log((usename))
+console.log((username))
 let userage = 22;
 console.log(userage)
-cont 
+console.log(typeof(username))
+console.log(typeof(userage))
