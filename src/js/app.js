@@ -1,10 +1,4 @@
-let username="niusha";
-console.log((username))
-let userage = 22;
-let is_Login = true
-let data;
-console.log(userage)
-console.log(typeof(username))
-console.log(typeof(userage))
-console.log(typeof(is_Login))
-console.log(typeof(data))
+let first_num = +prompt("enter your first number")
+let second_num = +prompt("enter your second num")
+alert (first_num + second_num)
+alert(first_num - second_num)
